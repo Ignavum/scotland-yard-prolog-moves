@@ -21,7 +21,11 @@ Example: all stations that can be reached from station 1 by cab, cab and bus.
 Cs = [46, 58].
 ```
 
+The transports are `cab`, `bus`, `underground` and `ferry`. In the game only Mr. X can take the ferry, so leave those moves out for the detectives.
+
 With an installed SWI-Prolog, load the module first with `use_module('scotland-yard-moves.pl').`
 
 ## Change the map
 Edit `scotland-yard-map.json`, then run `node generate.ts` in `tools`. It checks the map and writes `scotland-yard-facts.pl`.
+
+Each connection is listed once, with the smaller station as `from`.

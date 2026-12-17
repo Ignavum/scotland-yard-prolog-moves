@@ -2,6 +2,9 @@
   "name": "scotland-yard-tools",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "generate": "node generate.ts",
     "prolog": "node prolog.ts",
