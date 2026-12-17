@@ -1,0 +1,18 @@
+{
+  "name": "scotland-yard-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.ts",
+    "prolog": "node prolog.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "swipl-wasm": "^8.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
